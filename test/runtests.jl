@@ -2,6 +2,8 @@ using Test
 using ARLReader
 
 @testset "ARLReader" begin
+    include("aqua.jl")
+
     @testset "Meteorological utilities" begin
         # Potential temperature at surface
         θ = pottemp(293.15, 1000.0)

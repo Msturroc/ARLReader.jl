@@ -1,8 +1,5 @@
 module ARLReader
 
-using Dates
-using Statistics
-
 export ARLFile, GridTup, RecordInfo
 export read_arl, load_field, available_levels, available_variables
 export vapor_press, dewpoint, rh_from_q, pottemp, wind_from_components
